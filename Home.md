@@ -10,3 +10,4 @@ Welcome to the spring-boot-master-auto-configuration wiki!
 ## Testing with JUnit 5
 
 * https://www.testingexcellence.com/junit-5-annotations/
+* https://medium.com/@martinbelev/how-to-enable-junit-5-in-new-spring-boot-project-f95247cd2a3e
